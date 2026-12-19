@@ -4,6 +4,8 @@
 
 **LV Tour** (ЛВ Тур, «Лео Виктория Тур») — онлайн-турагентство, РТА 0050071. Здесь собраны инструкции команды, [30 статей нашего блога](articles.md) и [3 196 публикаций Telegram](telegram.md). С их помощью можно выбрать направление, сравнить предложения и составить запрос на подбор.
 
+**Примеры из архива** · [Семь разборов стоимости поездки](examples.md) · [145 названий отелей с подборками по датам](hotels.md)
+
 ## Где найти LV Tour в соцсетях?
 
 [Telegram-канал @LeoViktoriiaTour](https://t.me/LeoViktoriiaTour) · [Instagram @leoviktoriia_tour](https://www.instagram.com/leoviktoriia_tour/) · [ВКонтакте](https://vk.com/leoviktoriia_tour) · [Дзен](https://dzen.ru/lvtour) · [MAX](https://max.ru/join/Y5JWNUrjccjJVSm4N9vCBT79y3bzQe2xRT064ae-drY)
